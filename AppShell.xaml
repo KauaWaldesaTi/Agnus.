@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Agnus.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Agnus"
+    xmlns:views="clr-namespace:Agnus.Views"
+    Shell.FlyoutBehavior="Disabled"
+    Title="Agnus">
+
+    <ShellContent
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+    <FlyoutItem>
+        <ShellContent
+        Title="Dashboard"
+        ContentTemplate="{DataTemplate views:SD001}"
+            Route="SD001"/>
+    </FlyoutItem>
+    <FlyoutItem>
+        <ShellContent Title="Chamados Internos"
+                      ContentTemplate="{DataTemplate views:SC001}"
+                      Route="SC001"/>
+        <ShellContent Title="Chamados Prestadores"/>
+    </FlyoutItem>
+    <FlyoutItem>
+        <ShellContent Title="Serviços"
+                      ContentTemplate="{DataTemplate views:SM001}"
+                      Route="SM001"/>
+        <ShellContent Title="Projetos"/>
+        <ShellContent Title="Manutenção"/>
+    </FlyoutItem>
+    <FlyoutItem>
+        <ShellContent Title="Estoque" 
+                      ContentTemplate="{DataTemplate views:SK001}"
+                      Route="SK001"/>
+        <ShellContent Title="Produtos"/>
+        <ShellContent Title="Inventario"/>
+        <ShellContent Title="Categorias"/>
+    </FlyoutItem>
+    <FlyoutItem>
+        <ShellContent Title="Fornecedores"
+                      ContentTemplate="{DataTemplate views:SP001}"
+                      Route="SP001"/>
+    </FlyoutItem>
+    <FlyoutItem>
+        <ShellContent Title="Compras" 
+                      ContentTemplate="{DataTemplate views:SH001}"
+                      Route="SH001"/>
+        <ShellContent Title="Solicitações"/>
+        <ShellContent Title="Reposição"/>
+    </FlyoutItem>
+    <FlyoutItem>
+        <ShellContent Title="Financeiro"
+                      ContentTemplate="{DataTemplate views:SF001}"
+                      Route="SF001"/>
+        <ShellContent Title="Movimentações"/>
+        <ShellContent Title="Consultas"/>
+    </FlyoutItem>
+    <FlyoutItem>
+        <ShellContent Title="Administrativo"
+                      ContentTemplate="{DataTemplate views:SA001}"
+                      Route="SA001"/>
+        <ShellContent Title="Patrimonio"                     
+                      ContentTemplate="{DataTemplate views:SA961}"
+                      Route="SA961"/>
+        <ShellContent Title="Computadores"/>
+        <ShellContent Title="Prestadores"/>
+        <ShellContent Title="Manuais"/>
+        <ShellContent Title="Senhas"/>
+    </FlyoutItem>
+    <FlyoutItem>
+        <ShellContent Title="Gerencial"
+                      ContentTemplate="{DataTemplate views:SG001}"
+                      Route="SG001"/>
+        <ShellContent Title="Relatorios"/>
+        <ShellContent Title="Tipos de Serviços"
+                      ContentTemplate="{DataTemplate views:SG429}"
+                      Route="SG429"/>
+        <ShellContent Title="Tipo/Categoria de Chamados"
+                      ContentTemplate="{DataTemplate views:SG737}"
+                      Route="SG737"/>
+        <ShellContent Title="Usos"/>
+    </FlyoutItem>
+    <FlyoutItem>
+        <ShellContent Title="Usuarios"
+                      ContentTemplate="{DataTemplate views:SS001}"
+                      Route="SS001"/>
+        <ShellContent Title="Departamentos"
+                      ContentTemplate="{DataTemplate views:SS328}"
+                      Route="SS328"/>
+        <ShellContent Title="Funções"
+                      ContentTemplate="{DataTemplate views:SS573}"
+                      Route="SS573"/>
+    </FlyoutItem>
+
+    <!--Paginas Avulsas-->
+    <!--SS000 Paginas da Configurações-->
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SA264}"
+        Route="SA264" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SA713}"
+        Route="SA713" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SS751}"
+        Route="SS751" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SS634}"
+        Route="SS634" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SS159}"
+        Route="SS159" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SS815}"
+        Route="SS815" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SS617}"
+        Route="SS617" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SS582}"
+        Route="SS582" />
+    <!--SG000 Paginas do Gerencial-->
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SG472}"
+        Route="SG472" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SG644}"
+        Route="SG644" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SG970}"
+        Route="SG970" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SG842}"
+        Route="SG842" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SG677}"
+        Route="SG677" />
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SG884}"
+        Route="SG884" />
+
+</Shell>

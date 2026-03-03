@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Agnus.MainPage"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             xmlns:local="clr-namespace:Agnus.ViewModels">
+    <ContentPage.BindingContext>
+        <local:LoginViewModel/>
+    </ContentPage.BindingContext>
+    
+    <ContentPage.Behaviors>
+        <toolkit:StatusBarBehavior StatusBarColor="#ffc746" StatusBarStyle="LightContent" />
+    </ContentPage.Behaviors>
+    
+    <!-- Grid Principal -->
+    <Grid x:Name="MainGrid" RowSpacing="20" Padding="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Espaço Superior -->
+        <BoxView Grid.Row="0" BackgroundColor="Transparent" />
+
+        <!-- Conteúdo Central -->
+        <StackLayout x:Name="Vertical" Grid.Row="1" Spacing="20">
+            <!-- Logo -->
+            <Image x:Name="LogoImage" MaximumHeightRequest="250" Source="logo.png" />
+
+            <!-- Campos de Entrada -->
+            <Entry x:Name="UsernameEntry" Keyboard="Numeric" Placeholder="Usuário" Text="{Binding _users.Id}"  />
+            <Entry x:Name="PasswordEntry" Placeholder="Senha" Text="{Binding _users.Password}" IsPassword="True"  />
+            <Entry x:Name="EmpresaEntry" Placeholder="Empresa" Keyboard="Numeric" Text="{Binding tenantId}" Completed="Entry_Completed" />
+
+            <!-- Botão Entrar -->
+            <Button x:Name="LoginButton" Text="Entrar" Command="{Binding _logarCommand}" TextColor="White" CornerRadius="25" />
+
+            <!-- Link Esqueceu a Senha -->
+            <Label  FontSize="14" TextColor="#0078D7" HorizontalOptions="Center" />
+        </StackLayout>
+
+        <!-- Espaço Inferior -->
+        <BoxView Grid.Row="2" BackgroundColor="Transparent" />
+    </Grid>
+
+</ContentPage>
