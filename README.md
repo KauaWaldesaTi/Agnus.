@@ -52,5 +52,57 @@ Desenvolver uma solução completa para:
 
 ---
 
-## 📂 Estrutura do Projeto
 
+---
+
+## 🧠 Arquitetura
+
+O projeto segue o padrão:
+
+- MVVM (Model-View-ViewModel)
+- Separação de responsabilidades
+- Código organizado e escalável
+
+---
+
+## 🗄️ Banco de Dados
+
+- SQL Server
+Completo mais de 40 tabelas
+
+---
+
+## 🔗 Funcionalidades Técnicas
+
+- Integração com banco de dados
+- Persistência de dados
+- Validações de formulário
+- Tratamento de exceções
+- Organização em camadas
+
+---
+
+## 📚 Aprendizados
+
+Durante o desenvolvimento, foram aplicados conceitos como:
+
+- Desenvolvimento desktop com WPF
+- Binding e DataContext (XAML)
+- Arquitetura MVVM
+- Integração com banco de dados
+- Boas práticas em C#
+
+---
+
+## 🔗 Futuras melhorias
+
+
+- 📊 Dashboard com métricas
+- 🔔 Alertas de SLA
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Kauã** 
+Email: kauasteter06@gmail.com🚀
